@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "currency-code-validation-claim-audit"
+version = "0.1.0"
+description = "Offline audit of documented currency-code claims"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+currency-code-validation-claim-audit = "currency_code_validation_claim_audit.audit:main"
+
+[tool.setuptools.packages.find]
+include = ["currency_code_validation_claim_audit*"]
